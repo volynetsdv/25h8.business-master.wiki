@@ -1,0 +1,1 @@
+Project almost ready for proaction. Just need to clear code from temporary commits, delete unusable classes and add summary.
